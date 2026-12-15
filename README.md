@@ -10,7 +10,7 @@ The *Fill-Mask Association Test* (FMAT) is an integrative, probability-based soc
 
 <!-- badges: start -->
 
-[![CRAN-Version](https://www.r-pkg.org/badges/version/FMAT?color=red)](https://CRAN.R-project.org/package=FMAT) [![GitHub-Version](https://img.shields.io/github/r-package/v/psychbruce/FMAT?label=GitHub&color=orange)](https://github.com/psychbruce/FMAT) [![R-CMD-check](https://github.com/psychbruce/FMAT/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/psychbruce/FMAT/actions/workflows/R-CMD-check.yaml) [![CRAN-Downloads](https://cranlogs.r-pkg.org/badges/grand-total/FMAT)](https://CRAN.R-project.org/package=FMAT) [![GitHub-Stars](https://img.shields.io/github/stars/psychbruce/FMAT?style=social)](https://github.com/psychbruce/FMAT/stargazers)
+[![CRAN-Version](https://www.r-pkg.org/badges/version/FMAT?color=red)](https://CRAN.R-project.org/package=FMAT) [![GitHub-Version](https://img.shields.io/github/r-package/v/psychbruce/FMAT?label=GitHub&color=orange)](https://github.com/psychbruce/FMAT) [![R-CMD-check](https://github.com/psychbruce/FMAT/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/psychbruce/FMAT/actions/workflows/R-CMD-check.yaml) [![CRAN-Downloads](https://cranlogs.r-pkg.org/badges/grand-total/FMAT)](https://CRAN.R-project.org/package=FMAT) [![GitHub-Stars](https://img.shields.io/github/stars/psychbruce/FMAT?style=social)](https://github.com/psychbruce/FMAT)
 
 <!-- badges: end -->
 
@@ -28,17 +28,19 @@ Bruce H. W. S. Bao 包寒吴霜
 
 ### (1) FMAT Package
 
--   Bao, H. W. S. (2023). *FMAT: The Fill-Mask Association Test*. <https://doi.org/10.32614/CRAN.package.FMAT>
+- Bao, H. W. S. (2023). *FMAT: The Fill-Mask Association Test*. <https://doi.org/10.32614/CRAN.package.FMAT>
 
 ### (2) FMAT Research Articles - Methodology
 
--   Bao, H. W. S. (2024). The Fill-Mask Association Test (FMAT): Measuring propositions in natural language. *Journal of Personality and Social Psychology, 127*(3), 537–561. <https://doi.org/10.1037/pspa0000396>
+- Bao, H. W. S. (2024). The Fill-Mask Association Test (FMAT): Measuring propositions in natural language. *Journal of Personality and Social Psychology, 127*(3), 537–561. <https://doi.org/10.1037/pspa0000396>
 
 ### (3) FMAT Research Articles - Applications
 
--   Bao, H. W. S., & Gries, P. (2024). Intersectional race–gender stereotypes in natural language. *British Journal of Social Psychology, 63*(4), 1771–1786. <https://doi.org/10.1111/bjso.12748>
--   Bao, H. W. S., & Gries, P. (2025). Biases about Chinese people in English language use: Stereotypes, prejudice and discrimination. *China Quarterly, 263*, 830–842. <https://doi.org/10.1017/S0305741025100532>
--   Wang, Z., Xia, H., Bao, H. W. S., Jing, Y., & Gu, R. (2025). Artificial intelligence is stereotypically linked more with socially dominant groups in natural language. *Advanced Science, 12*(39), e08623. <https://doi.org/10.1002/advs.202508623>
+- Bao, H. W. S., & Gries, P. (2024). Intersectional race–gender stereotypes in natural language. *British Journal of Social Psychology, 63*(4), 1771–1786. <https://doi.org/10.1111/bjso.12748>
+- Bao, H. W. S., & Gries, P. (2025). Biases about Chinese people in English language use: Stereotypes, prejudice and discrimination. *China Quarterly, 263*, 830–842. <https://doi.org/10.1017/S0305741025100532>
+- Bao, H. W. S., Long, Y., & Li, R. (2027). The BIAS map of 264 global cultural groups across English and Chinese discourse. *American Psychologist*. <https://doi.org/10.1037/amp0001847>
+- Bao, H. W. S., Ma, L., & Wang, Z. (2026). Economic inequality in history: Perceived and objective changes align but diverge from public attention. *Journal of Pacific Rim Psychology, 20*, Article 18344909261444110. <https://doi.org/10.1177/18344909261444110>
+- Wang, Z., Xia, H., Bao, H. W. S., Jing, Y., & Gu, R. (2025). Artificial intelligence is stereotypically linked more with socially dominant groups in natural language. *Advanced Science, 12*(39), e08623. <https://doi.org/10.1002/advs.202508623>
 
 ## Installation
 
@@ -97,7 +99,7 @@ pip install transformers huggingface-hub
 pip install torch --index-url https://download.pytorch.org/whl/cu130
 ```
 
--   See [Guidance for GPU Acceleration] if you have an NVIDIA GPU device on your PC and would use GPU to accelerate the pipeline. See also [PyTorch Build Command](https://pytorch.org/get-started/locally/) and install [CUDA Toolkit 13.0](https://developer.nvidia.com/cuda-13-0-0-download-archive).
+- See [Guidance for GPU Acceleration] if you have an NVIDIA GPU device on your PC and would use GPU to accelerate the pipeline. See also [PyTorch Build Command](https://pytorch.org/get-started/locally/) and install [CUDA Toolkit 13.0](https://developer.nvidia.com/cuda-13-0-0-download-archive).
 
 #### Option 2: Install Specific Versions (with Downloading Progress Bars)
 
@@ -114,9 +116,9 @@ pip install transformers==4.40.2 huggingface-hub==0.20.3
 pip install torch==2.2.1 --index-url https://download.pytorch.org/whl/cu121
 ```
 
--   According to the May 2024 releases, "transformers" ≥ 4.41 depends on "huggingface-hub" ≥ 0.23. The "transformers" (4.40.2) and "huggingface-hub" (0.20.3) can display progress bars when downloading BERT models.
--   Proxy users may use the "global mode" (全局模式) to download models.
--   If you find the error `HTTPSConnectionPool(host='huggingface.co', port=443)`, please try to (1) reinstall [Anaconda](https://www.anaconda.com/download/success) so that some unknown issues may be fixed, or (2) downgrade the "[urllib3](https://pypi.org/project/urllib3/)" package to version ≤ 1.25.11 (`pip install urllib3==1.25.11`) so that it will use HTTP proxies (rather than HTTPS proxies as in later versions) to connect to Hugging Face.
+- According to the May 2024 releases, "transformers" ≥ 4.41 depends on "huggingface-hub" ≥ 0.23. The "transformers" (4.40.2) and "huggingface-hub" (0.20.3) can display progress bars when downloading BERT models.
+- Proxy users may use the "global mode" (全局模式) to download models.
+- If you find the error `HTTPSConnectionPool(host='huggingface.co', port=443)`, please try to (1) reinstall [Anaconda](https://www.anaconda.com/download/success) so that some unknown issues may be fixed, or (2) downgrade the "[urllib3](https://pypi.org/project/urllib3/)" package to version ≤ 1.25.11 (`pip install urllib3==1.25.11`) so that it will use HTTP proxies (rather than HTTPS proxies as in later versions) to connect to Hugging Face.
 
 ## Guidance for FMAT
 
@@ -140,13 +142,13 @@ Use `FMAT_run()` to get raw data (probability estimates) for further analysis.
 
 Several steps of preprocessing have been included in the function for easier use (see `FMAT_run()` for details).
 
--   For BERT variants using `<mask>` rather than `[MASK]` as the mask token, the input query will be *automatically* modified so that users can always use `[MASK]` in query design.
--   For some BERT variants, special prefix characters such as `\u0120` and `\u2581` will be *automatically* added to match the whole words (rather than subwords) for `[MASK]`.
+- For BERT variants using `<mask>` rather than `[MASK]` as the mask token, the input query will be *automatically* modified so that users can always use `[MASK]` in query design.
+- For some BERT variants, special prefix characters such as `\u0120` and `\u2581` will be *automatically* added to match the whole words (rather than subwords) for `[MASK]`.
 
 ### Notes
 
--   Improvements are ongoing, especially for more diverse (less popular) BERT models.
--   If you have problems using the functions, please report at [GitHub Issues](https://github.com/psychbruce/FMAT/issues).
+- Improvements are ongoing, especially for more diverse (less popular) BERT models.
+- If you have problems using the functions, please report at [GitHub Issues](https://github.com/psychbruce/FMAT/issues).
 
 ## Guidance for GPU Acceleration
 
@@ -154,17 +156,17 @@ By default, the `FMAT` package uses CPU to enable the functionality for all user
 
 Test results (on the developer's computer, depending on BERT model size):
 
--   CPU (Intel 13th-Gen i7-1355U): 500\~1000 queries/min
--   GPU (NVIDIA GeForce RTX 2050): 1500\~3000 queries/min
+- CPU (Intel 13th-Gen i7-1355U): 500\~1000 queries/min
+- GPU (NVIDIA GeForce RTX 2050): 1500\~3000 queries/min
 
 Checklist:
 
 1.  Ensure that you have an NVIDIA GPU device (e.g., GeForce RTX Series) and an NVIDIA GPU driver installed on your system.
 2.  Install PyTorch (Python `torch` package) with CUDA support.
-    -   Find guidance for installation command at <https://pytorch.org/get-started/locally/>.
-    -   CUDA is available only on Windows and Linux, but not on MacOS.
-    -   If you have installed a version of `torch` without CUDA support, please first uninstall it (command: `pip uninstall torch`).
-    -   You may also install the corresponding version of CUDA Toolkit (e.g., for the `torch` version supporting CUDA 12.1, the same version of [CUDA Toolkit 12.1](https://developer.nvidia.com/cuda-12-1-0-download-archive) may also be installed).
+    - Find guidance for installation command at <https://pytorch.org/get-started/locally/>.
+    - CUDA is available only on Windows and Linux, but not on MacOS.
+    - If you have installed a version of `torch` without CUDA support, please first uninstall it (command: `pip uninstall torch`).
+    - You may also install the corresponding version of CUDA Toolkit (e.g., for the `torch` version supporting CUDA 12.1, the same version of [CUDA Toolkit 12.1](https://developer.nvidia.com/cuda-12-1-0-download-archive) may also be installed).
 
 ## BERT Models
 
@@ -189,11 +191,11 @@ The reliability and validity of the following 12 English BERT models for the FMA
 
 For details about [BERT](https://arxiv.org/abs/1810.04805), see:
 
--   [What is Fill-Mask? [HuggingFace]](https://huggingface.co/tasks/fill-mask)
--   [An Explorable BERT [HuggingFace]](https://huggingface.co/spaces/exbert-project/exbert)
--   [BERT Model Documentation [HuggingFace]](https://huggingface.co/docs/transformers/main/en/model_doc/bert)
--   [Illustrated BERT](https://jalammar.github.io/illustrated-bert/)
--   [Visual Guide to BERT](https://jalammar.github.io/a-visual-guide-to-using-bert-for-the-first-time/)
+- [What is Fill-Mask? [HuggingFace]](https://huggingface.co/tasks/fill-mask)
+- [An Explorable BERT [HuggingFace]](https://huggingface.co/spaces/exbert-project/exbert)
+- [BERT Model Documentation [HuggingFace]](https://huggingface.co/docs/transformers/main/en/model_doc/bert)
+- [Illustrated BERT](https://jalammar.github.io/illustrated-bert/)
+- [Visual Guide to BERT](https://jalammar.github.io/a-visual-guide-to-using-bert-for-the-first-time/)
 
 ``` r
 library(FMAT)
@@ -553,16 +555,16 @@ BERT_info(models.zh)
 
 **Missing values of year tokens (1800\~2019):**
 
--   `"albert"` series: 3 missing
-    -   1807, 1809, 1817
--   `"ModernBERT"` series: 65 missing
-    -   1801\~1829, 1831\~1839, 1841\~1847, 1849, 1851\~1859, 1869, 1871\~1875, 1877\~1879, 1883
--   `"roberta"` series, `"muppet"` series, `"bart"` series, `"distilroberta-base"`, `"cardiffnlp/twitter-roberta-base"`, `"vinai/bertweet-large"`: 79 missing
-    -   1801\~1829, 1831\~1839, 1841\~1849, 1851\~1859, 1864, 1866\~1869, 1871\~1879, 1881\~1885, 1887, 1891, 1892, 1894
--   `"vinai/bertweet-base"`: 29 missing
-    -   1801\~1811, 1813\~1814, 1816\~1819, 1821\~1823, 1825\~1829, 1831, 1833, 1834, 1843
--   `"BiomedBERT"` series: 163 missing
-    -   1801\~1949, 1951\~1959, 1961\~1964, 1967
+- `"albert"` series: 3 missing
+  - 1807, 1809, 1817
+- `"ModernBERT"` series: 65 missing
+  - 1801\~1829, 1831\~1839, 1841\~1847, 1849, 1851\~1859, 1869, 1871\~1875, 1877\~1879, 1883
+- `"roberta"` series, `"muppet"` series, `"bart"` series, `"distilroberta-base"`, `"cardiffnlp/twitter-roberta-base"`, `"vinai/bertweet-large"`: 79 missing
+  - 1801\~1829, 1831\~1839, 1841\~1849, 1851\~1859, 1864, 1866\~1869, 1871\~1879, 1881\~1885, 1887, 1891, 1892, 1894
+- `"vinai/bertweet-base"`: 29 missing
+  - 1801\~1811, 1813\~1814, 1816\~1819, 1821\~1823, 1825\~1829, 1831, 1833, 1834, 1843
+- `"BiomedBERT"` series: 163 missing
+  - 1801\~1949, 1951\~1959, 1961\~1964, 1967
 
 #### Information of the Chinese Models
 
@@ -606,8 +608,8 @@ BERT_info(models.zh)
 
 **Missing values of year tokens (1800\~2019):**
 
--   All: 77 missing
-    -   1801\~1839, 1841\~1849, 1851\~1859, 1861\~1866, 1869, 1872\~1879, 1881, 1883, 1887, 1891, 1892
+- All: 77 missing
+  - 1801\~1839, 1841\~1849, 1851\~1859, 1861\~1866, 1869, 1872\~1879, 1881, 1883, 1887, 1891, 1892
 
 #### Device Information
 
