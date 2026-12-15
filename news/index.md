@@ -17,8 +17,8 @@ Old versions are completely deprecated.
   subwords.
   - A smaller decay value would give greater weight to the former
     subwords than to the latter subwords.
-  - The *i*-th subword $w_{i}$ has the raw weight score as
-    $\text{weight}\left( w_{i} \right) = decay^{i}$.
+  - The *i*-th subword $`w_i`$ has the raw weight score as
+    $`\text{weight}(w_i) = decay^i`$.
   - See also
     [`weight_decay()`](https://psychbruce.github.io/FMAT/reference/weight_decay.md)
     for computational details.

@@ -46,6 +46,13 @@ Bruce H. W. S. Bao 包寒吴霜
   English language use: Stereotypes, prejudice and discrimination.
   *China Quarterly, 263*, 830–842.
   <https://doi.org/10.1017/S0305741025100532>
+- Bao, H. W. S., Long, Y., & Li, R. (2027). The BIAS map of 264 global
+  cultural groups across English and Chinese discourse. *American
+  Psychologist*. <https://doi.org/10.1037/amp0001847>
+- Bao, H. W. S., Ma, L., & Wang, Z. (2026). Economic inequality in
+  history: Perceived and objective changes align but diverge from public
+  attention. *Journal of Pacific Rim Psychology, 20*,
+  Article 18344909261444110. <https://doi.org/10.1177/18344909261444110>
 - Wang, Z., Xia, H., Bao, H. W. S., Jing, Y., & Gu, R. (2025).
   Artificial intelligence is stereotypically linked more with socially
   dominant groups in natural language. *Advanced Science, 12*(39),
@@ -60,6 +67,7 @@ and `torch`).
 ### (1) R Package
 
 ``` r
+
 ## Method 1: Install from CRAN
 install.packages("FMAT")
 
@@ -278,6 +286,7 @@ For details about [BERT](https://arxiv.org/abs/1810.04805), see:
   BERT](https://jalammar.github.io/a-visual-guide-to-using-bert-for-the-first-time/)
 
 ``` r
+
 library(FMAT)
 models = c(
   "bert-base-uncased",
@@ -467,6 +476,7 @@ vinai/bertweet-large    1356 MB
 ```
 
 ``` r
+
 BERT_info(models)
 ```
 
@@ -494,6 +504,7 @@ We are using a more comprehensive list of 32 English BERT models and 32
 Chinese BERT models in our ongoing and future projects.
 
 ``` r
+
 library(FMAT)
 set_cache_folder("G:/HuggingFace_Cache/")  # models saved in portable SSD
 
